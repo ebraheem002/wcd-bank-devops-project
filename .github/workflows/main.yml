@@ -1,0 +1,25 @@
+name: WCD Bank DevOps Workflow
+
+on:
+  push:
+    branches:
+      - main  
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest  
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v4  
+
+    - name: Run Welcome Script
+      run: |
+        echo "Hit $First_Name"
+        echo "Starting Datacom DevOps Pipeline for WCD Bank..."
+        echo "Environment setup is complete."
+      env:
+        First_Name: Ali
+    - name: Simulate Big Red Button
+      run: |
+        echo "Deploying infrastructure components..."
+        echo "Virtual Machine provisioning logic initiated successfully!"
